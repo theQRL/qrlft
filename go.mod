@@ -3,7 +3,7 @@ module github.com/theQRL/qrlft/v4
 go 1.26.0
 
 // direct crypto module
-require golang.org/x/crypto v0.59.0
+require golang.org/x/crypto v0.60.0
 
 require (
 	github.com/theQRL/go-qrllib v0.11.0
